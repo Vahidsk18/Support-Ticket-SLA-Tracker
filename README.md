@@ -273,3 +273,11 @@ Create a `.env` file inside the `backend` directory.
 DATABASE_URL=
 JWT_SECRET=
 PORT=
+
+## Submission
+
+This repository contains the completed Support Ticket SLA Tracker implementation.
+
+
+
+
